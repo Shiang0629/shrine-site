@@ -1,6 +1,6 @@
 /* 神社巡禮互動導覽：離線快取（PWA）
    網站檔案有更新時，把 VERSION 改一個新的名字，使用者下次開啟就會換成新版。 */
-const VERSION = 'jinja-2026-12-18';
+const VERSION = 'jinja-2026-12-18-2';
 const CORE = [
   './',
   './index.html',
@@ -40,6 +40,9 @@ self.addEventListener('fetch', e => {
     );
     return;
   }
+
+  /* 音樂檔：瀏覽器會分段下載，直接交給網路處理，不放進快取 */
+  if (url.origin === location.origin && (req.headers.has('range') || /\.mp3$/i.test(url.pathname))) return;
 
   /* 網站自己的檔案（樣式、程式、圖示）：先用快取，背景再更新 */
   if (url.origin === location.origin) {
