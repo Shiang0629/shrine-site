@@ -1,0 +1,19 @@
+{
+  "name": "神社巡禮互動導覽",
+  "short_name": "神社巡禮",
+  "description": "日本六座神社與寺院的互動導覽：洗手、參拜、抽籤、畫繪馬、買御守。",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#2b2420",
+  "theme_color": "#2b2420",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
