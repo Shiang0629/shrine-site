@@ -1,6 +1,6 @@
 /* 神社巡禮互動導覽：離線快取（PWA）
    網站檔案有更新時，把 VERSION 改一個新的名字，使用者下次開啟就會換成新版。 */
-const VERSION = 'jinja-2026-12-18-2';
+const VERSION = 'jinja-2026-12-18c';
 const CORE = [
   './',
   './index.html',
